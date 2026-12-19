@@ -2,7 +2,7 @@
 
 **Last updated:** 19 December 2026
 
-This Privacy Policy explains how **OutOut** (`com.aistudio.rally.vqmzkn`) collects, uses, stores, and shares information when you use the Android app.
+This Privacy Policy explains how **OutOut** (`appname`) collects, uses, stores, and shares information when you use the Android app.
 
 ## 1. Information We Collect
 
